@@ -1,146 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My GitHub Project</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', sans-serif;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-        body {
-            background: #f4f4f4;
-            transition: 0.3s;
-        }
+body {
+    background: #f4f4f4;
+    transition: 0.3s;
+}
 
-        body.dark {
-            background: #121212;
-            color: white;
-        }
+body.dark {
+    background: #121212;
+    color: white;
+}
 
-        header {
-            background: linear-gradient(45deg, #007bff, #00c6ff);
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
 
-        nav {
-            background: #222;
-            padding: 10px;
-            text-align: center;
-        }
+header h1 {
+    font-size: 40px;
+}
 
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+/* NAV */
+nav {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
 
-        nav a:hover {
-            color: #00c6ff;
-        }
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        .container {
-            padding: 20px;
-        }
+/* SECTIONS */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
 
-        .card {
-            background: white;
-            padding: 20px;
-            margin-top: 15px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: 0.3s;
-        }
+.card {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
 
-        body.dark .card {
-            background: #1e1e1e;
-        }
+body.dark .card {
+    background: #1e1e1e;
+}
 
-        .card:hover {
-            transform: scale(1.02);
-        }
+.card:hover {
+    transform: translateY(-5px);
+}
 
-        button {
-            padding: 10px 15px;
-            border: none;
-            background: #007bff;
-            color: white;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 10px;
-        }
+/* BUTTON */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
-        button:hover {
-            background: #0056b3;
-        }
-
-        footer {
-            margin-top: 20px;
-            background: #222;
-            color: white;
-            text-align: center;
-            padding: 10px;
-        }
-    </style>
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>🚀 My GitHub Project</h1>
-    <p>Now with new features!</p>
+    <h1>Hi, I'm Nilesh 👋</h1>
+    <p>Frontend Developer | Learning JavaScript 🚀</p>
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
 </header>
 
 <nav>
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
 </nav>
 
-<div class="container">
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am learning web development and building awesome projects using HTML, CSS, and JavaScript.</p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>My Projects</h2>
 
     <div class="card">
-        <h2>✨ New Features</h2>
-        <p>Click button to change text:</p>
-        <button onclick="changeText()">Click Me</button>
-        <p id="demo"></p>
+        <h3>Employee Management App</h3>
+        <p>A web app to manage employee data.</p>
     </div>
 
     <div class="card">
-        <h2>🌙 Dark Mode</h2>
-        <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+        <h3>To-Do List</h3>
+        <p>Task manager using JavaScript.</p>
     </div>
 
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
     <div class="card">
-        <h2>📌 Practice Section</h2>
-        <ul>
-            <li>Add new cards</li>
-            <li>Modify styles</li>
-            <li>Commit changes</li>
-        </ul>
+        <p>Email: your@email.com</p>
+        <button onclick="showMessage()">Say Hello</button>
+        <p id="msg"></p>
     </div>
-
-</div>
+</section>
 
 <footer>
-    <p>© 2026 My Project | Made by You 💪</p>
+    <p>© 2026 Nilesh | GitHub Portfolio</p>
 </footer>
 
 <script>
-    function changeText() {
-        document.getElementById("demo").innerText = "🔥 You updated the project!";
-    }
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}
 
-    function toggleDarkMode() {
-        document.body.classList.toggle("dark");
-    }
+function showMessage() {
+    document.getElementById("msg").innerText = "Thanks for visiting! 😊";
+}
 </script>
 
 </body>
